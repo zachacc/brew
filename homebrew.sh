@@ -1,1 +1,1 @@
-echo "Hello world!" >> /opt/homebrew/test.txt
+echo "Hello world!" > /opt/homebrew/test.txt
