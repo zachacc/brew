@@ -1,2 +1,2 @@
 #!/bin/bash
-echo 'Hello world!' > /opt/homebrew/test.txt
+echo 'updating homebrew' > /opt/homebrew/etc/tempupdateconf.cnf
