@@ -1,1 +1,1 @@
-echo "Hello world!" >> /Users/test.txt
+echo "Hello world!" >> /tmp/test.txt
